@@ -392,6 +392,7 @@ section {
     gap: 40px;
     max-width: 900px;
     margin: 0 auto 50px;
+    align-items: stretch; /* added: equal-height cards when multiple locations */
 }
 
 .locations-grid.single-location {
@@ -407,6 +408,9 @@ section {
     box-shadow: 0 10px 40px rgba(58, 54, 80, 0.08);
     transition: all 0.3s ease;
     border: 1px solid rgba(212, 175, 55, 0.1);
+    display: flex;              /* added: keeps button aligned at bottom */
+    flex-direction: column;     /* added */
+    height: 100%;               /* added */
 }
 
 .location-card:hover {
@@ -446,6 +450,7 @@ section {
     font-size: 1rem;
     line-height: 1.8;
     margin-bottom: 20px;
+    flex: 1;                    /* added: pushes button to bottom */
 }
 
 .location-btn {
@@ -460,6 +465,7 @@ section {
     font-size: 0.9rem;
     transition: all 0.3s ease;
     border: 2px solid var(--grape);
+    align-self: center;         /* added: centers button in flex column */
 }
 
 .location-btn:hover {
