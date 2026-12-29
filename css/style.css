@@ -392,7 +392,7 @@ section {
     gap: 40px;
     max-width: 900px;
     margin: 0 auto 50px;
-    align-items: stretch; /* added: equal-height cards when multiple locations */
+    align-items: stretch;
 }
 
 .locations-grid.single-location {
@@ -408,9 +408,9 @@ section {
     box-shadow: 0 10px 40px rgba(58, 54, 80, 0.08);
     transition: all 0.3s ease;
     border: 1px solid rgba(212, 175, 55, 0.1);
-    display: flex;              /* added: keeps button aligned at bottom */
-    flex-direction: column;     /* added */
-    height: 100%;               /* added */
+    display: flex;
+    flex-direction: column;
+    height: 100%;
 }
 
 .location-card:hover {
@@ -450,7 +450,7 @@ section {
     font-size: 1rem;
     line-height: 1.8;
     margin-bottom: 20px;
-    flex: 1;                    /* added: pushes button to bottom */
+    flex: 1;
 }
 
 .location-btn {
@@ -465,7 +465,7 @@ section {
     font-size: 0.9rem;
     transition: all 0.3s ease;
     border: 2px solid var(--grape);
-    align-self: center;         /* added: centers button in flex column */
+    align-self: center;
 }
 
 .location-btn:hover {
@@ -1035,7 +1035,7 @@ section {
 
 .contact-info .contact-item {
     display: flex;
-    align-items: center;
+    align-items: flex-start;   /* added: allows multi-line addresses to align nicely */
     gap: 16px;
     margin-bottom: 20px;
 }
@@ -1060,6 +1060,7 @@ section {
 
 .contact-info .contact-item .value {
     color: var(--slate-light);
+    line-height: 1.7;          /* added: cleaner spacing for multiple addresses */
 }
 
 .contact-form input,
